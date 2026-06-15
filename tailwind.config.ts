@@ -14,8 +14,11 @@ export default {
     },
     extend: {
       fontFamily: {
-        serif: ['Cormorant Garamond', 'Georgia', 'serif'],
+        display: ['Bricolage Grotesque', 'Inter', 'system-ui', 'sans-serif'],
         sans: ['Inter', 'system-ui', 'sans-serif'],
+        // `serif` kept as an alias to the display face so any legacy
+        // `font-serif` usage still resolves to the brand display type.
+        serif: ['Bricolage Grotesque', 'Inter', 'system-ui', 'sans-serif'],
       },
       colors: {
         border: "hsl(var(--border))",
@@ -43,21 +46,19 @@ export default {
           DEFAULT: "hsl(var(--accent))",
           foreground: "hsl(var(--accent-foreground))",
         },
-        warm: {
-          DEFAULT: "hsl(var(--warm))",
-          foreground: "hsl(var(--warm-foreground))",
-        },
-        ocean: {
-          DEFAULT: "hsl(var(--ocean))",
-          deep: "hsl(var(--ocean-deep))",
-          light: "hsl(var(--ocean-light))",
-        },
         sand: {
           DEFAULT: "hsl(var(--sand))",
           light: "hsl(var(--sand-light))",
         },
-        dune: "hsl(var(--dune))",
-        stone: "hsl(var(--stone))",
+        olive: {
+          DEFAULT: "hsl(var(--olive))",
+          deep: "hsl(var(--olive-deep))",
+        },
+        ink: "hsl(var(--ink))",
+        surf: {
+          DEFAULT: "hsl(var(--surf))",
+          light: "hsl(var(--surf-light))",
+        },
         popover: {
           DEFAULT: "hsl(var(--popover))",
           foreground: "hsl(var(--popover-foreground))",

@@ -1,28 +1,34 @@
 import Header from "@/components/landing/Header";
 import Hero from "@/components/landing/Hero";
-import WhatIsLaDuna from "@/components/landing/WhatIsLaDuna";
-import Pillars from "@/components/landing/Pillars";
-import Lifestyle from "@/components/landing/Lifestyle";
-import WaysToBePart from "@/components/landing/WaysToBePart";
-import Location from "@/components/landing/Location";
-import WhoIsItFor from "@/components/landing/WhoIsItFor";
-import Contact from "@/components/landing/Contact";
+import ThePlace from "@/components/landing/ThePlace";
+import ChooseYourWayIn from "@/components/landing/ChooseYourWayIn";
+import InvestmentValue from "@/components/landing/InvestmentValue";
+import WhyItsReal from "@/components/landing/WhyItsReal";
+import Experience from "@/components/landing/Experience";
+import DesignSustainability from "@/components/landing/DesignSustainability";
+import Team from "@/components/landing/Team";
+import Invitation from "@/components/landing/Invitation";
 import Footer from "@/components/landing/Footer";
+import { Seo } from "@/components/Seo";
 
 const Index = () => {
   return (
-    <main className="overflow-hidden">
+    <>
+      <Seo />
       <Header />
-      <Hero />
-      <WhatIsLaDuna />
-      <Pillars />
-      <Lifestyle />
-      <WaysToBePart />
-      <Location />
-      <WhoIsItFor />
-      <Contact />
+      <main className="overflow-hidden">
+        <Hero />
+        <ThePlace />
+        <ChooseYourWayIn />
+        <InvestmentValue />
+        <WhyItsReal />
+        <Experience />
+        <DesignSustainability />
+        <Team />
+        <Invitation />
+      </main>
       <Footer />
-    </main>
+    </>
   );
 };
 
