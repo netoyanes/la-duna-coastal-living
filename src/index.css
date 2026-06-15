@@ -1,4 +1,12 @@
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500&display=swap');
+/* La Duna — Brand design system.
+ *
+ * Palette is derived from the brand deck: a warm cream canvas, deep olive
+ * green for display + primary accents, a near-black brown ink, and a muted
+ * surf teal used sparingly. Typography pairs a characterful heavy display
+ * grotesque (Bricolage Grotesque — a stand-in for the deck's Clash/Hatton
+ * display face) with a calm humanist sans (Inter). See README to swap fonts.
+ */
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@300;400;500;600&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -6,115 +14,96 @@
 
 @layer base {
   :root {
-    /* La Duna - Coastal Earth Palette */
-    --background: 40 30% 97%;
-    --foreground: 30 10% 20%;
+    /* ── Canvas ─────────────────────────────────────────────── */
+    --background: 43 39% 92%; /* warm cream #F3EEE1 */
+    --foreground: 26 24% 13%; /* near-black brown ink #2A211A */
 
-    --card: 40 25% 95%;
-    --card-foreground: 30 10% 20%;
+    --card: 44 38% 95%;
+    --card-foreground: 26 24% 13%;
 
-    --popover: 40 30% 97%;
-    --popover-foreground: 30 10% 20%;
+    --popover: 44 40% 96%;
+    --popover-foreground: 26 24% 13%;
 
-    /* Primary - Ocean Blue */
-    --primary: 195 35% 35%;
-    --primary-foreground: 40 30% 97%;
+    /* ── Primary: deep olive ────────────────────────────────── */
+    --primary: 74 28% 31%; /* olive #5A6438 */
+    --primary-foreground: 43 39% 95%;
 
-    /* Secondary - Sand */
-    --secondary: 38 35% 90%;
-    --secondary-foreground: 30 10% 25%;
+    /* ── Secondary: warm sand ───────────────────────────────── */
+    --secondary: 40 33% 88%;
+    --secondary-foreground: 26 22% 18%;
 
-    /* Muted - Warm Gray */
-    --muted: 35 15% 88%;
-    --muted-foreground: 30 8% 45%;
+    /* ── Muted warm grays ───────────────────────────────────── */
+    --muted: 38 22% 87%;
+    --muted-foreground: 32 11% 38%;
 
-    /* Accent - Dune Sage */
-    --accent: 85 20% 45%;
-    --accent-foreground: 40 30% 97%;
+    /* ── Accent: muted surf teal ────────────────────────────── */
+    --accent: 190 22% 42%;
+    --accent-foreground: 43 39% 95%;
 
-    /* Warm - Sand Highlight */
-    --warm: 35 40% 85%;
-    --warm-foreground: 30 10% 20%;
+    --destructive: 0 60% 45%;
+    --destructive-foreground: 43 39% 95%;
 
-    /* Ocean variations */
-    --ocean: 195 40% 45%;
-    --ocean-deep: 200 45% 25%;
-    --ocean-light: 190 30% 75%;
+    --border: 38 24% 83%;
+    --input: 38 24% 83%;
+    --ring: 74 28% 31%;
 
-    /* Earth tones */
-    --sand: 38 35% 88%;
-    --sand-light: 40 30% 94%;
-    --dune: 45 25% 70%;
-    --stone: 30 8% 35%;
+    --radius: 0.5rem;
 
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 40 30% 97%;
+    /* ── Named brand tokens ─────────────────────────────────── */
+    --sand: 43 39% 92%;
+    --sand-light: 44 42% 96%;
+    --olive: 74 28% 31%;
+    --olive-deep: 76 32% 24%;
+    --ink: 26 24% 13%;
+    --surf: 190 22% 42%;
+    --surf-light: 190 24% 60%;
 
-    --border: 35 20% 85%;
-    --input: 35 20% 85%;
-    --ring: 195 35% 35%;
-
-    --radius: 0.25rem;
-
-    --sidebar-background: 40 25% 95%;
-    --sidebar-foreground: 30 10% 25%;
-    --sidebar-primary: 195 35% 35%;
-    --sidebar-primary-foreground: 40 30% 97%;
-    --sidebar-accent: 85 20% 45%;
-    --sidebar-accent-foreground: 40 30% 97%;
-    --sidebar-border: 35 20% 85%;
-    --sidebar-ring: 195 35% 35%;
+    --sidebar-background: 44 38% 95%;
+    --sidebar-foreground: 26 22% 18%;
+    --sidebar-primary: 74 28% 31%;
+    --sidebar-primary-foreground: 43 39% 95%;
+    --sidebar-accent: 190 22% 42%;
+    --sidebar-accent-foreground: 43 39% 95%;
+    --sidebar-border: 38 24% 83%;
+    --sidebar-ring: 74 28% 31%;
   }
 
+  /* Dark mode kept for completeness; the brand is light-first. */
   .dark {
-    --background: 30 15% 8%;
-    --foreground: 40 20% 90%;
-
-    --card: 30 12% 12%;
-    --card-foreground: 40 20% 90%;
-
-    --popover: 30 15% 8%;
-    --popover-foreground: 40 20% 90%;
-
-    --primary: 195 35% 55%;
-    --primary-foreground: 30 15% 8%;
-
-    --secondary: 30 10% 18%;
-    --secondary-foreground: 40 20% 90%;
-
-    --muted: 30 10% 20%;
-    --muted-foreground: 35 10% 60%;
-
-    --accent: 85 25% 40%;
-    --accent-foreground: 40 20% 90%;
-
-    --warm: 35 20% 20%;
-    --warm-foreground: 40 20% 90%;
-
-    --ocean: 195 40% 50%;
-    --ocean-deep: 200 40% 35%;
-    --ocean-light: 190 25% 40%;
-
-    --sand: 38 15% 20%;
-    --sand-light: 40 12% 15%;
-    --dune: 45 15% 35%;
-    --stone: 30 8% 65%;
-
-    --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 40 20% 90%;
-
-    --border: 30 10% 20%;
-    --input: 30 10% 20%;
-    --ring: 195 35% 55%;
-
-    --sidebar-background: 30 12% 10%;
-    --sidebar-foreground: 40 20% 90%;
-    --sidebar-primary: 195 35% 55%;
-    --sidebar-primary-foreground: 30 15% 8%;
-    --sidebar-accent: 85 25% 40%;
-    --sidebar-accent-foreground: 40 20% 90%;
-    --sidebar-border: 30 10% 20%;
-    --sidebar-ring: 195 35% 55%;
+    --background: 26 18% 9%;
+    --foreground: 43 30% 92%;
+    --card: 26 16% 12%;
+    --card-foreground: 43 30% 92%;
+    --popover: 26 18% 9%;
+    --popover-foreground: 43 30% 92%;
+    --primary: 74 26% 55%;
+    --primary-foreground: 26 18% 9%;
+    --secondary: 26 12% 18%;
+    --secondary-foreground: 43 30% 92%;
+    --muted: 26 12% 20%;
+    --muted-foreground: 38 14% 62%;
+    --accent: 190 26% 52%;
+    --accent-foreground: 26 18% 9%;
+    --destructive: 0 50% 40%;
+    --destructive-foreground: 43 30% 92%;
+    --border: 26 12% 22%;
+    --input: 26 12% 22%;
+    --ring: 74 26% 55%;
+    --sand: 26 18% 14%;
+    --sand-light: 26 14% 18%;
+    --olive: 74 26% 55%;
+    --olive-deep: 76 30% 40%;
+    --ink: 43 30% 92%;
+    --surf: 190 26% 52%;
+    --surf-light: 190 20% 40%;
+    --sidebar-background: 26 16% 11%;
+    --sidebar-foreground: 43 30% 92%;
+    --sidebar-primary: 74 26% 55%;
+    --sidebar-primary-foreground: 26 18% 9%;
+    --sidebar-accent: 190 26% 52%;
+    --sidebar-accent-foreground: 26 18% 9%;
+    --sidebar-border: 26 12% 22%;
+    --sidebar-ring: 74 26% 55%;
   }
 }
 
@@ -133,14 +122,26 @@
   }
 
   h1, h2, h3, h4, h5, h6 {
-    font-family: 'Cormorant Garamond', Georgia, serif;
-    @apply font-light tracking-wide;
+    font-family: 'Bricolage Grotesque', 'Inter', system-ui, sans-serif;
+    @apply font-bold tracking-tight;
+  }
+
+  /* Respect reduced-motion globally — disable smooth scroll + animations. */
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+    }
   }
 }
 
 @layer components {
   .section-padding {
-    @apply px-6 py-20 md:px-12 md:py-32 lg:px-20 lg:py-40;
+    @apply px-6 py-20 md:px-12 md:py-28 lg:px-20 lg:py-36;
   }
 
   .container-narrow {
@@ -152,15 +153,15 @@
   }
 
   .text-display {
-    @apply text-4xl md:text-5xl lg:text-6xl xl:text-7xl leading-[1.1] tracking-tight;
+    @apply text-5xl md:text-6xl lg:text-7xl xl:text-8xl leading-[0.98] tracking-tight;
   }
 
   .text-headline {
-    @apply text-3xl md:text-4xl lg:text-5xl leading-[1.15] tracking-tight;
+    @apply text-3xl md:text-4xl lg:text-5xl leading-[1.05] tracking-tight;
   }
 
   .text-subheadline {
-    @apply text-xl md:text-2xl leading-relaxed font-light;
+    @apply text-lg md:text-xl leading-relaxed font-light;
   }
 
   .text-body {
@@ -168,7 +169,7 @@
   }
 
   .text-micro {
-    @apply text-sm tracking-widest uppercase font-medium;
+    @apply text-xs tracking-[0.2em] uppercase font-semibold;
   }
 
   .divider-horizontal {
@@ -176,7 +177,13 @@
   }
 
   .divider-accent {
-    @apply w-12 h-px bg-accent;
+    @apply w-12 h-0.5 bg-primary;
+  }
+
+  /* Brand locator strip uses a tabular, wide-tracked treatment. */
+  .locator-strip {
+    @apply text-[0.7rem] md:text-xs tracking-[0.18em] uppercase font-medium;
+    font-variant-numeric: tabular-nums;
   }
 }
 
@@ -189,23 +196,33 @@
     animation: fadeIn 1.2s ease-out forwards;
   }
 
-  @keyframes fadeUp {
-    from {
-      opacity: 0;
-      transform: translateY(30px);
-    }
-    to {
-      opacity: 1;
-      transform: translateY(0);
+  /* Hand-drawn dune/wave underline that draws itself in. */
+  .draw-line path {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 1;
+    animation: drawLine 1.6s ease-out 0.6s forwards;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .draw-line path {
+      stroke-dashoffset: 0;
+      animation: none;
     }
   }
 
-  @keyframes fadeIn {
-    from {
-      opacity: 0;
-    }
+  @keyframes drawLine {
     to {
-      opacity: 1;
+      stroke-dashoffset: 0;
     }
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
   }
 }
